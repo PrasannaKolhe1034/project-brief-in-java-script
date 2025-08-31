@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <title>Random Number Generator</title>
+</head>
+<body>
+
+    <h1>Random Number Generator</h1>
+
+    <div id="randomNumberDisplay">
+        ?
+    </div>
+
+    <button id="generateButton">
+        Generate Number
+    </button>
+
+    <script>
+        let generateButton = document.getElementById('generateButton');
+        let randomNumberDisplay = document.getElementById('randomNumberDisplay');
+
+        function generateAndDisplayNumber() {
+            const randomNumber = Math.floor(Math.random() * 10) + 1;
+            randomNumberDisplay.textContent = randomNumber;
+        }
+
+        generateButton.addEventListener('click', generateAndDisplayNumber);
+    </script>
+</body>
+</html>
